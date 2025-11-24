@@ -1,0 +1,28 @@
+
+
+main{
+    font-weight: 800;
+    font-size: 44px;
+}
+
+.container {
+    outline: 2px solid black;
+
+  margin: 0 auto;
+  padding: 20px;
+  width: 1024px;
+}
+
+.header{
+    font-size: 56px;
+}
+
+.header_text {
+    text-align: center;
+
+}
+
+
+.footer{
+    font-size: 20px;
+}
